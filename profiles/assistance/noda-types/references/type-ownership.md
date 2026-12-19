@@ -1,0 +1,1 @@
+Distinguish types owned by the active project from types supplied by packages or the runtime. Inspect object members, enum values, and required fields in returned metadata. A name match alone cannot establish compatibility. Keep this workflow to inspection and explanation.

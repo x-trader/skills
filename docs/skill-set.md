@@ -1,18 +1,18 @@
-# XTrader MCP Skill Set
+# Noda MCP Skill Set
 
 The first skill set contains ten MCP-only skills:
 
-1. `xtrader-session`
-2. `xtrader-catalog`
-3. `xtrader-types`
-4. `xtrader-nodes`
-5. `xtrader-core-nodes`
-6. `xtrader-visual-graphs`
-7. `xtrader-graph-plan`
-8. `xtrader-governance`
-9. `xtrader-backtests`
-10. `xtrader-direct`
+1. `noda-session`
+2. `noda-catalog`
+3. `noda-types`
+4. `noda-nodes`
+5. `noda-core-nodes`
+6. `noda-visual-graphs`
+7. `noda-graph-plan`
+8. `noda-governance`
+9. `noda-backtests`
+10. `noda-direct`
 
-Scope: these skills guide agents that use XTrader MCP tools. They are not for non-MCP workflows.
+Scope: these skills guide agents that use Noda MCP tools. They are not for non-MCP workflows.
 
-`xtrader-core-nodes` is an agent-facing capability guide for built-in visual scripting nodes. It should help agents choose and search Core nodes by exact catalog display names rather than by source-code concepts.
+`noda-core-nodes` is an agent-facing capability guide for built-in visual scripting nodes. It should help agents choose and search Core nodes by exact catalog display names rather than by source-code concepts.

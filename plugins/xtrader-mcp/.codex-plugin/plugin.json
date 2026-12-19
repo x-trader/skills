@@ -1,6 +1,0 @@
-{
-  "name": "xtrader-mcp",
-  "version": "0.1.0",
-  "description": "Agent skills for working with XTrader MCP project sessions, semantic catalog discovery, types, nodes, visual graphs, graph plans, governance, backtests, and direct fallback.",
-  "skills": ["./skills/"]
-}

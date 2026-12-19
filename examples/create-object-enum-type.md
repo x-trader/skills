@@ -2,7 +2,7 @@
 
 **Endpoint**: `/mcp` through Direct fallback, because type creation is Direct MCP only.
 
-**Skills**: `xtrader-session`, `xtrader-types`, `xtrader-governance`, `xtrader-direct`
+**Skills**: `noda-session`, `noda-types`, `noda-governance`, `noda-direct`
 
 ## Object Type Sequence
 

@@ -1,0 +1,1 @@
+For the proposal, enumerate added or removed nodes and edges, then any changes to form data, default inputs, generic type arguments, or array member types. Preserve unrelated nodes, edges, and layout. Inspect the persisted plan's validation result. The built-in Assistance procedure governs forwarding the reviewed summary and fingerprint and requesting explicit approval.

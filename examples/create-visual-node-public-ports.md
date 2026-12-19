@@ -2,12 +2,12 @@
 
 **Endpoint**: start with `/mcp/agent-ready/v1`; use `/mcp` only if visual-node creation or raw graph access is unavailable through AgentReady.
 
-**Skills**: `xtrader-session`, `xtrader-catalog`, `xtrader-core-nodes`, `xtrader-nodes`, `xtrader-visual-graphs`, `xtrader-graph-plan`, `xtrader-governance`, `xtrader-direct`
+**Skills**: `noda-session`, `noda-catalog`, `noda-core-nodes`, `noda-nodes`, `noda-visual-graphs`, `noda-graph-plan`, `noda-governance`, `noda-direct`
 
 ## Sequence
 
 1. Verify active AgentReady session with `get_current_project_context`.
-2. Load `xtrader-visual-graphs` to reason about `VisualNode`, `FlowGraph`, and public port nodes.
+2. Load `noda-visual-graphs` to reason about `VisualNode`, `FlowGraph`, and public port nodes.
 3. Use catalog search to resolve official Core IO public port node codes:
    - `ValueInputPort`
    - `ValueOutputPort`

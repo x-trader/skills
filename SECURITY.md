@@ -1,6 +1,6 @@
 # Security
 
-These skills influence agent behavior when using XTrader MCP tools.
+These skills influence agent behavior when using Noda MCP tools.
 
 Rules:
 

@@ -2,7 +2,7 @@
 
 ## v0.1.0
 
-- Initial release of XTrader MCP skills pack
+- Initial release of Noda MCP skills pack
 - Nine MCP-only agent skills: session, catalog, types, nodes, visual-graphs, graph-plan, governance, backtests, direct
 - Added type guidance for object types, enum types, compatibility, usage, impact, and mutation
 - Added node guidance for node schemas, form data, generic params, and array port types

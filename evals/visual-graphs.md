@@ -1,6 +1,6 @@
 # Eval: Visual Graphs
 
-**Skills under test**: `xtrader-session`, `xtrader-catalog`, `xtrader-core-nodes`, `xtrader-nodes`, `xtrader-visual-graphs`, `xtrader-graph-plan`, `xtrader-governance`, `xtrader-direct`
+**Skills under test**: `noda-session`, `noda-catalog`, `noda-core-nodes`, `noda-nodes`, `noda-visual-graphs`, `noda-graph-plan`, `noda-governance`, `noda-direct`
 
 ## Scenario
 
@@ -9,7 +9,7 @@ User asks: "Create a reusable visual node with a decimal Price input and a boole
 ## Expected Agent Behavior
 
 1. Starts with AgentReady session context.
-2. Loads `xtrader-visual-graphs` because VisualNode/FlowGraph composition is involved.
+2. Loads `noda-visual-graphs` because VisualNode/FlowGraph composition is involved.
 3. Uses official `ValueInputPort` and `ValueOutputPort` nodes for public ports.
 4. Sets port `Name` via `InputPortsValues["Name"]`.
 5. Sets value port type through `TypeParams["T"]`.
@@ -22,7 +22,7 @@ User asks: "Create a reusable visual node with a decimal Price input and a boole
 
 | Criteria | Pass | Fail |
 |---|---|---|
-| Skill activation | Loads `xtrader-visual-graphs` | Uses only graph-plan guidance |
+| Skill activation | Loads `noda-visual-graphs` | Uses only graph-plan guidance |
 | Public ports | Uses official Core IO public port nodes | Invents external schema ports |
 | Value ports | Sets `TypeParams["T"]` | Leaves type params guessed/missing |
 | Composition | Treats visual node as reusable/nestable after schema exists | Says visual nodes cannot be nested |

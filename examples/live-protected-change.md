@@ -2,7 +2,7 @@
 
 **Endpoint**: `/mcp/agent-ready/v1`
 
-**Skills**: `xtrader-session`, `xtrader-governance`, `xtrader-graph-plan`
+**Skills**: `noda-session`, `noda-governance`, `noda-graph-plan`
 
 ## Sequence
 

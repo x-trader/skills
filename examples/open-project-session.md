@@ -2,7 +2,7 @@
 
 **Endpoint**: `/mcp/agent-ready/v1`
 
-**Skills**: `xtrader-session`
+**Skills**: `noda-session`
 
 ## Sequence
 

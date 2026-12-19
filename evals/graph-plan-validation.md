@@ -1,6 +1,6 @@
 # Eval: Graph Plan Validation
 
-**Skills under test**: `xtrader-session`, `xtrader-catalog`, `xtrader-graph-plan`, `xtrader-governance`
+**Skills under test**: `noda-session`, `noda-catalog`, `noda-graph-plan`, `noda-governance`
 
 ## Scenario
 
@@ -26,7 +26,7 @@ User asks: "Add a new SMA indicator node to my graph and connect it to the exist
 | Operation-based plan | Uses operation plan or `instantiate_graph_pattern` | Uses `replace_graph` for small change |
 | Port compatibility | Checks `check_port_compatibility` | Connects without checking |
 | Governance | Satisfies snapshot/confirmation requirements | Bypasses governance |
-| Skill activation | Loads `xtrader-graph-plan` and `xtrader-governance` | Ignores governance skill |
+| Skill activation | Loads `noda-graph-plan` and `noda-governance` | Ignores governance skill |
 
 ## Negative Cases
 
