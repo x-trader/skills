@@ -2,7 +2,7 @@
 
 **Endpoint**: start with `/mcp/agent-ready/v1`; use `/mcp` because backtest tools are Direct MCP-only.
 
-**Skills**: `xtrader-session`, `xtrader-backtests`, `xtrader-direct`
+**Skills**: `noda-session`, `noda-backtests`, `noda-direct`
 
 ## Sequence
 

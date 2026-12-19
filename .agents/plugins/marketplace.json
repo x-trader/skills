@@ -1,17 +1,17 @@
 {
-  "name": "xtrader-skills",
+  "name": "noda-skills",
   "owner": {
-    "name": "X-Trader"
+    "name": "Noda"
   },
   "interface": {
-    "displayName": "X-Trader Skills"
+    "displayName": "Noda Skills"
   },
   "schemaVersion": "0.1",
   "plugins": [
     {
-      "name": "xtrader-mcp",
-      "source": "./plugins/xtrader-mcp",
-      "description": "Agent skills for XTrader MCP AgentReady, types, nodes, visual graphs, backtests, and direct fallback workflows."
+      "name": "noda-mcp",
+      "source": "./plugins/noda-mcp",
+      "description": "Agent skills for Noda MCP AgentReady, types, nodes, visual graphs, backtests, and direct fallback workflows."
     }
   ]
 }

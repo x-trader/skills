@@ -2,7 +2,7 @@
 
 **Endpoint**: start with `/mcp/agent-ready/v1`; use `/mcp` only if full node schema or Direct node-data mutation is required.
 
-**Skills**: `xtrader-session`, `xtrader-catalog`, `xtrader-nodes`, `xtrader-graph-plan`, `xtrader-governance`, `xtrader-direct`
+**Skills**: `noda-session`, `noda-catalog`, `noda-nodes`, `noda-graph-plan`, `noda-governance`, `noda-direct`
 
 ## Sequence
 

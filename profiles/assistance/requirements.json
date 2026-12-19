@@ -1,5 +1,5 @@
 {
-  "xtrader-catalog": {
+  "noda-catalog": {
     "agentReady": [
       "search_catalog",
       "resolve_intent_concepts",
@@ -8,14 +8,14 @@
     "direct": [],
     "requiresApproval": false
   },
-  "xtrader-core-nodes": {
+  "noda-core-nodes": {
     "agentReady": [
       "search_catalog"
     ],
     "direct": [],
     "requiresApproval": false
   },
-  "xtrader-visual-graphs": {
+  "noda-visual-graphs": {
     "agentReady": [],
     "direct": [
       "get_graph",
@@ -23,7 +23,7 @@
     ],
     "requiresApproval": false
   },
-  "xtrader-types": {
+  "noda-types": {
     "agentReady": [],
     "direct": [
       "search_available_types",
@@ -32,7 +32,7 @@
     ],
     "requiresApproval": false
   },
-  "xtrader-nodes": {
+  "noda-nodes": {
     "agentReady": [],
     "direct": [
       "search_available_nodes",
@@ -40,7 +40,7 @@
     ],
     "requiresApproval": false
   },
-  "xtrader-graph-plan": {
+  "noda-graph-plan": {
     "agentReady": [
       "check_port_compatibility"
     ],

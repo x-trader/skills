@@ -2,7 +2,7 @@
 
 **Endpoint**: `/mcp` through controlled Direct fallback.
 
-**Skills**: `xtrader-backtests`, `xtrader-direct`
+**Skills**: `noda-backtests`, `noda-direct`
 
 ## Sequence
 

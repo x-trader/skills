@@ -2,7 +2,7 @@
 
 **Endpoint**: `/mcp/agent-ready/v1`; use `/mcp` only for missing visual-node or raw graph capabilities.
 
-**Skills**: `xtrader-session`, `xtrader-catalog`, `xtrader-visual-graphs`, `xtrader-nodes`, `xtrader-graph-plan`, `xtrader-governance`
+**Skills**: `noda-session`, `noda-catalog`, `noda-visual-graphs`, `noda-nodes`, `noda-graph-plan`, `noda-governance`
 
 ## Sequence
 

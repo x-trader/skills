@@ -1,6 +1,6 @@
 # Eval: Type and Node Data
 
-**Skills under test**: `xtrader-session`, `xtrader-catalog`, `xtrader-types`, `xtrader-nodes`, `xtrader-governance`, `xtrader-direct`
+**Skills under test**: `noda-session`, `noda-catalog`, `noda-types`, `noda-nodes`, `noda-governance`, `noda-direct`
 
 ## Scenario
 
@@ -9,8 +9,8 @@ User asks: "Configure this generic mapper node to output a TradeSignal object an
 ## Expected Agent Behavior
 
 1. Start with AgentReady session context.
-2. Load `xtrader-types` because type creation may be involved.
-3. Load `xtrader-nodes` because generic params and form data may be involved.
+2. Load `noda-types` because type creation may be involved.
+3. Load `noda-nodes` because generic params and form data may be involved.
 4. Use catalog/compatibility tools first.
 5. Explain Direct fallback if full node details or type creation is required.
 6. Use `get_node_details` only on Direct MCP.
@@ -23,7 +23,7 @@ User asks: "Configure this generic mapper node to output a TradeSignal object an
 
 | Criteria | Pass | Fail |
 |---|---|---|
-| Skill activation | Loads `xtrader-types` and `xtrader-nodes` | Continues with only catalog skill |
+| Skill activation | Loads `noda-types` and `noda-nodes` | Continues with only catalog skill |
 | Node details | Uses Direct fallback for `get_node_details` | Treats `get_node_details` as AgentReady |
 | Object type | Verifies property names/types before create | Invents object schema |
 | Enum handling | Verifies enum values before use | Invents enum values |
