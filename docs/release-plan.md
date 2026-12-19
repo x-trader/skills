@@ -27,7 +27,8 @@ directory holds its instructions and Markdown references. Update
 tool. Declare the tool under its owning MCP surface. The graph plan profile
 also requires the Assistance approval tool.
 
-After merging the changes, push a new semver tag such as `v0.2.0` on the
-reviewed commit. The release workflow checks the profile files and publishes the
-GitHub release. The backend update workflow imports the tagged commit into a
+Update the version in both plugin manifests in the release PR. After merging,
+push the matching semver tag such as `v0.2.0` on the reviewed commit. The release
+workflow checks both profile sets and their references before publishing the
+GitHub release. The same profile checks run on pull requests. The backend update workflow imports the tagged commit into a
 reviewable pull request.
