@@ -5,20 +5,25 @@
       "resolve_intent_concepts",
       "check_port_compatibility"
     ],
-    "direct": [],
+    "direct": [
+      "search_available_nodes",
+      "get_node_details"
+    ],
     "requiresApproval": false
   },
   "noda-core-nodes": {
-    "agentReady": [
-      "search_catalog"
+    "agentReady": [],
+    "direct": [
+      "search_available_nodes"
     ],
-    "direct": [],
     "requiresApproval": false
   },
   "noda-visual-graphs": {
     "agentReady": [],
     "direct": [
       "get_graph",
+      "get_graph_summary",
+      "get_graph_page",
       "get_node_details"
     ],
     "requiresApproval": false
@@ -46,6 +51,8 @@
     ],
     "direct": [
       "get_graph",
+      "get_graph_summary",
+      "get_graph_page",
       "get_node_details",
       "plan_graph_change"
     ],

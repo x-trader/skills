@@ -1,6 +1,6 @@
 {
   "name": "noda-mcp",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Agent skills for working with Noda MCP project sessions, semantic catalog discovery, types, node data, Core nodes, visual graphs, graph plans, governance, backtests, and direct fallback.",
   "skills": ["./skills/"]
 }
