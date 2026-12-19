@@ -1,0 +1,54 @@
+{
+  "xtrader-catalog": {
+    "agentReady": [
+      "search_catalog",
+      "resolve_intent_concepts",
+      "check_port_compatibility"
+    ],
+    "direct": [],
+    "requiresApproval": false
+  },
+  "xtrader-core-nodes": {
+    "agentReady": [
+      "search_catalog"
+    ],
+    "direct": [],
+    "requiresApproval": false
+  },
+  "xtrader-visual-graphs": {
+    "agentReady": [],
+    "direct": [
+      "get_graph",
+      "get_node_details"
+    ],
+    "requiresApproval": false
+  },
+  "xtrader-types": {
+    "agentReady": [],
+    "direct": [
+      "search_available_types",
+      "get_type_details",
+      "check_type_compatibility"
+    ],
+    "requiresApproval": false
+  },
+  "xtrader-nodes": {
+    "agentReady": [],
+    "direct": [
+      "search_available_nodes",
+      "get_node_details"
+    ],
+    "requiresApproval": false
+  },
+  "xtrader-graph-plan": {
+    "agentReady": [
+      "check_port_compatibility"
+    ],
+    "direct": [
+      "get_graph",
+      "get_node_details",
+      "plan_graph_change"
+    ],
+    "requiresApproval": true
+  }
+}

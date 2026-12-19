@@ -1,0 +1,38 @@
+name: Release skills
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate release tag and Assistance profiles
+        env:
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: |
+          python3 - <<\PY
+          import json, os, re
+          from pathlib import Path
+
+          assert re.fullmatch(r"v[0-9]+\.[0-9]+\.[0-9]+", os.environ["RELEASE_TAG"])
+          root = Path("profiles/assistance")
+          requirements = json.loads((root / "requirements.json").read_text())
+          assert {path.parent.name for path in root.glob("*/SKILL.md")} == set(requirements)
+          for name in requirements:
+              path = root / name
+              text = (path / "SKILL.md").read_text()
+              assert f"\nname: {name}\n" in text
+              for reference in re.findall(r"\((references/[^)]+)\)", text):
+                  assert (path / reference).is_file(), (name, reference)
+          PY
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: gh release create "$RELEASE_TAG" --verify-tag --generate-notes

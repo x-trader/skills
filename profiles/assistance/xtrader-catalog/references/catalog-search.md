@@ -1,0 +1,1 @@
+Start with one narrow query and a limit of five. Search by meaningful node display name or concept. If the results include globally known items, verify availability against the project before using them. Check direction, kind, and type before proposing a connection. Describe any evidence that is missing.

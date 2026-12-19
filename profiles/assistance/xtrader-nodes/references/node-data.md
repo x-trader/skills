@@ -1,0 +1,1 @@
+A node schema defines the ports, supported form fields, and type parameters. Form data, default input values, generic bindings, and dynamic member types are graph instance data. Inspect the schema before suggesting any instance data. For group or array members, check the root port and configured member name and type.
