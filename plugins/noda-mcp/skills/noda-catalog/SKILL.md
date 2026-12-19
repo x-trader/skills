@@ -5,6 +5,8 @@ description: Use this skill when selecting or understanding Noda nodes, types, p
 
 # Noda Catalog Skill
 
+Pass an authenticated `projectSessionId` to `search_catalog` for the active version. A project name alone cannot identify an authorized project. Confirm each candidate against the actual node schema before proposing an edit.
+
 Load this skill when the task requires finding or evaluating nodes, types, or graph patterns.
 
 ## Core Rules
